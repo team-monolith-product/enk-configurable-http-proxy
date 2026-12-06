@@ -24,5 +24,3 @@ jobs:
             "valueFilePath": ["aws-apne2-dev-hackathon.yaml", "aws-apne2-dev-jupyter.yaml"]
           }
         }
-    secrets:
-      AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
