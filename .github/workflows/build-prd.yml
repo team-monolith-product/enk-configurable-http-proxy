@@ -24,5 +24,3 @@ jobs:
             "valueFilePath": ["aws-apne2-prd-hackathon.yaml", "aws-apne2-prd-jupyter.yaml"]
           }
         }
-    secrets:
-      AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
